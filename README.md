@@ -14,6 +14,12 @@
   <img src="https://img.shields.io/badge/Location-Ouagadougou%2C%20BF-0f172a?style=for-the-badge" alt="Location" />
 </div>
 
+<br />
+
+<div align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.fr.md">Français</a>
+</div>
+
 ---
 
 ### About
