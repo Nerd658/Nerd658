@@ -55,20 +55,22 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 | **[SentinelScan](https://github.com/Nerd658/sentinelscan)** | `Go` `PostgreSQL` `OpenSearch` `Docker` | Moteur distribué d'External Attack Surface Management (EASM) combinant découverte d'actifs sous contrôle de périmètre, suivi temporel DNS, inspection TLS X.509, fingerprinting de stacks et scoring d'exposition d'origine derrière CDN. |
 | **[DorkForge (dfg)](https://github.com/Nerd658/dorkforge)** | `Go` `CLI` `OSINT` `TLS` | CLI modulaire haute performance pour l'automatisation du Google Dorking (70+ signatures sur 12 catégories de risques), minage passif d'archives (Wayback/OTX), sondage HTTP concurrent et découverte d'origine via Certificate Transparency. |
 
-#### Produits SaaS en Production (Cofondateur & Ingénieur)
+#### Produits SaaS en Production (Cofondateur & Ingénieur — Dépôts privés)
 
-| Produit | Domaine | Description |
+> Les dépôts sources des produits SaaS commerciaux sont privés. Les liens directs vers les plateformes en ligne sont indiqués lorsqu'ils sont accessibles publiquement.
+
+| Produit | Visibilité & Domaine | Description |
 | :--- | :--- | :--- |
-| **[Jobsira](https://jobsira.com)** | `AI SaaS` `Full-Stack` | Plateforme SaaS orientée carrière intégrant génération de CV/lettres par IA, rapprochement offres/profil, traduction multilingue et simulation d'entretien vocal en temps réel. |
-| **[CertifyMagic](https://certifymagic.com)** | `SaaS` `Automation` | Plateforme automatisée de création, gestion multi-profils, contrôle d'accès et distribution vérifiable de certificats PDF haute fidélité. |
-| **[BienLoger](https://bienloger.africa)** | `PropTech` `Full-Stack` | Plateforme immobilière moderne facilitant la recherche cartographique, la gestion locative et la mise en relation sécurisée entre propriétaires et locataires. |
+| **Jobsira** | `Dépôt privé` `AI SaaS` | Plateforme SaaS orientée carrière intégrant génération de CV/lettres par IA, rapprochement offres/profil, traduction multilingue et simulation d'entretien vocal en temps réel. |
+| **[CertifyMagic](https://certifymagic.com)** | `Dépôt privé` `SaaS` `Automation` | Plateforme automatisée de création, gestion multi-profils, contrôle d'accès et distribution vérifiable de certificats PDF haute fidélité. |
+| **[BienLoger](https://bienloger.africa)** | `Dépôt privé` `PropTech` | Plateforme immobilière moderne facilitant la recherche cartographique, la gestion locative et la mise en relation sécurisée entre propriétaires et locataires. |
 
-#### Ingénierie Logicielle & Projets Personnels
+#### Ingénierie Logicielle & Projets Personnels (Dépôts publics)
 
 | Projet | Stack | Description |
 | :--- | :--- | :--- |
 | **[Tech Memory KB](https://github.com/Nerd658/tech-knowledge-base)** | `TypeScript` `React` `Vercel` | Moteur de mémoire technique et base d'incidents avec vue Quick Fix, détection de doublons et calcul de score qualité ([Live](https://tech-knowledge-base-theta.vercel.app)). |
-| **[Islam Tools & Assistant](https://github.com/Nerd658/islam-app)** | `React` `Python` `PWA` | Application web et PWA offrant calcul astronomique d'horaires mondiaux, recherche de ressources, support hors ligne et assistant IA interactif ([Live](https://islam-app-blush.vercel.app)). |
+| **[Islam Tools & Assistant](https://github.com/Nerd658/islam-app)** | `React` `Python` `PWA` | Application web et PWA offrant calcul astronomique d'horaires mondiaux, recherche de ressources, support hors ligne et assistant IA interactif ([Live](https://islam-tools.vercel.app/)). |
 | **[PharmaTrack Burkina](https://github.com/Nerd658/pharma-track-burkina)** | `Angular` `TypeScript` | Outil léger de gestion de stocks et de ventes conçu pour les pharmacies avec alertes de seuil critique et suivi d'expiration. |
 | **[Media-Scan](https://github.com/Nerd658/media-scan_sn)** | `FastAPI` `React` `Python` | Plateforme de monitoring média et de scoring d'influence avec alertes de pics d'engagement, tendances et distribution thématique. |
 | **[CivicGo](https://github.com/Nerd658/civicgo)** | `FastAPI` `React` `Python` | Plateforme d'engagement civique permettant de proposer, rejoindre et valider des actions locales avec suivi gamifié. |
@@ -98,13 +100,14 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **Arsenal AppSec & SecOps**
 
-`Checkmarx` · `SonarQube` · `Trivy` · `DefectDojo` · `Burp Suite` · `OWASP ZAP` · `MobSF` · `JADX` · `Wazuh` · `Falco` · `Coraza WAF` · `FortiWeb`
+`Opengrep` · `KICS` · `Trivy` · `Checkmarx` · `SonarQube` · `DefectDojo` · `Burp Suite` · `OWASP ZAP` · `MobSF` · `JADX` · `Wazuh` · `Falco` · `Coraza WAF` · `FortiWeb`
 
 ---
 

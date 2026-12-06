@@ -55,20 +55,22 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 | **[SentinelScan](https://github.com/Nerd658/sentinelscan)** | `Go` `PostgreSQL` `OpenSearch` `Docker` | Distributed External Attack Surface Management (EASM) engine combining scope-enforced asset discovery, DNS mutation tracking, TLS X.509 inspection, tech fingerprinting, and origin-exposure scoring behind CDNs. |
 | **[DorkForge (dfg)](https://github.com/Nerd658/dorkforge)** | `Go` `CLI` `OSINT` `TLS` | High-performance modular CLI for automated Google Dorking (70+ signatures across 12 risk categories), Wayback/OTX passive archive mining, concurrent endpoint probing, and origin discovery via Certificate Transparency. |
 
-#### Production SaaS Platforms (Co-founder & Engineer)
+#### Production SaaS Platforms (Co-founder & Engineer — Private Repositories)
 
-| Product | Domain | Description |
+> Source repositories for commercial SaaS products are private. Live product links are provided where publicly accessible.
+
+| Product | Visibility & Domain | Description |
 | :--- | :--- | :--- |
-| **[Jobsira](https://jobsira.com)** | `AI SaaS` `Full-Stack` | Career intelligence SaaS featuring AI-driven CV/cover letter generation, job-matching analysis, multilingual translation, and real-time voice interview simulation. |
-| **[CertifyMagic](https://certifymagic.com)** | `SaaS` `Automation` | Automated platform for high-fidelity PDF certificate generation, multi-tenant session management, access control, and verifiable credential sharing. |
-| **[BienLoger](https://bienloger.africa)** | `PropTech` `Full-Stack` | Modern real-estate platform streamlining property search, map-based discovery, tenant/landlord workflows, and verified listings. |
+| **Jobsira** | `Private Repo` `AI SaaS` | Career intelligence SaaS featuring AI-driven CV/cover letter generation, job-matching analysis, multilingual translation, and real-time voice interview simulation. |
+| **[CertifyMagic](https://certifymagic.com)** | `Private Repo` `SaaS` `Automation` | Automated platform for high-fidelity PDF certificate generation, multi-tenant session management, access control, and verifiable credential sharing. |
+| **[BienLoger](https://bienloger.africa)** | `Private Repo` `PropTech` | Modern real-estate platform streamlining property search, map-based discovery, tenant/landlord workflows, and verified listings. |
 
-#### Software Engineering & Side Projects
+#### Software Engineering & Side Projects (Public Repositories)
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[Tech Memory KB](https://github.com/Nerd658/tech-knowledge-base)** | `TypeScript` `React` `Vercel` | Personal incident memory engine and engineering runbook platform with Quick Fix views, duplicate detection, and completeness scoring ([Live](https://tech-knowledge-base-theta.vercel.app)). |
-| **[Islam Tools & Assistant](https://github.com/Nerd658/islam-app)** | `React` `Python` `PWA` | Web app and PWA offering astronomical prayer-time calculation, resource search, offline support, and an interactive AI assistant ([Live](https://islam-app-blush.vercel.app)). |
+| **[Islam Tools & Assistant](https://github.com/Nerd658/islam-app)** | `React` `Python` `PWA` | Web app and PWA offering astronomical prayer-time calculation, resource search, offline support, and an interactive AI assistant ([Live](https://islam-tools.vercel.app/)). |
 | **[PharmaTrack Burkina](https://github.com/Nerd658/pharma-track-burkina)** | `Angular` `TypeScript` | Lightweight pharmacy stock and sales tracker built for rural pharmacies with low-stock threshold alerts and expiration monitoring. |
 | **[Media-Scan](https://github.com/Nerd658/media-scan_sn)** | `FastAPI` `React` `Python` | Media monitoring and influence-scoring platform with engagement spike alerts, trend analytics, and topic distribution dashboards. |
 | **[CivicGo](https://github.com/Nerd658/civicgo)** | `FastAPI` `React` `Python` | Civic engagement platform enabling communities to propose, join, and validate local actions with gamified tracking. |
@@ -98,13 +100,14 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **AppSec & SecOps Arsenal**
 
-`Checkmarx` · `SonarQube` · `Trivy` · `DefectDojo` · `Burp Suite` · `OWASP ZAP` · `MobSF` · `JADX` · `Wazuh` · `Falco` · `Coraza WAF` · `FortiWeb`
+`Opengrep` · `KICS` · `Trivy` · `Checkmarx` · `SonarQube` · `DefectDojo` · `Burp Suite` · `OWASP ZAP` · `MobSF` · `JADX` · `Wazuh` · `Falco` · `Coraza WAF` · `FortiWeb`
 
 ---
 
