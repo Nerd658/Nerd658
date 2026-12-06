@@ -26,10 +26,10 @@
 
 Software Engineer, DevSecOps Engineer, and Application Security Specialist building scalable systems and offensive/defensive security tooling. My work sits at the intersection of **Software Engineering**, **DevSecOps**, and **Application Security** — designing resilient backends, automating security gates across CI/CD pipelines, and hardening applications from code to runtime.
 
-- **DevSecOps & CI/CD Security**: Secure SDLC, Shift-Left automation (SAST, SCA, DAST, IaC, secret & supply-chain controls, artifact signing), container hardening, and runtime threat detection.
+- **DevOps & DevSecOps**: CI/CD pipeline engineering, Infrastructure as Code (Terraform, Ansible), container orchestration, Shift-Left automation (SAST, SCA, DAST, IaC, secret & supply-chain controls, artifact signing), and Linux hardening.
 - **Application Security (AppSec)**: Web, REST/GraphQL API, and Mobile (Android/iOS) security testing, authentication/authorization reviews, business-logic auditing, and remediation engineering.
-- **Security Engineering & Tooling**: Custom security engines in Go, External Attack Surface Management (EASM), WAF reverse-proxy architectures (Coraza / OWASP CRS), and SIEM observability.
-- **Product & Full-Stack Engineering**: Co-founder and builder of production SaaS platforms spanning backend APIs, PostgreSQL data models, AI workflows, and cloud deployments.
+- **SIEM, Security Engineering & Malware Analysis**: End-to-end **Wazuh SIEM** stack deployment and tuning, custom security tooling in Go (EASM, OSINT), Coraza WAF architectures, **malware analysis**, and dedicated **isolated malware analysis lab** engineering.
+- **Product Engineering & Knowledge Sharing**: Co-founder and builder of production SaaS platforms (backend APIs, PostgreSQL, AI workflows), and technical creator sharing **DevOps, DevSecOps & security tutorials on YouTube**.
 
 ---
 
@@ -37,10 +37,12 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 
 | Domain | Focus Areas |
 | :--- | :--- |
-| **DevSecOps** | Secure SDLC, Security by Design, CI/CD Guardrails, Supply Chain Integrity, Infrastructure as Code |
+| **DevOps & DevSecOps** | CI/CD Automation, IaC (Terraform / Ansible), Docker / Kubernetes, Secure SDLC, Supply Chain Integrity |
 | **Application Security** | Web / API / Mobile Pentesting, Secure Coding, Vulnerability Qualification, OWASP Top 10 & ASVS |
-| **Security Engineering** | EASM, OSINT Automation, Reverse-Proxy WAF (Coraza), SIEM Detection, Runtime Security (Falco / Wazuh) |
-| **Software Engineering** | Multi-tenant SaaS, REST APIs, Real-Time AI Workflows, PostgreSQL Architecture, Containerized Deployments |
+| **SIEM & SecOps** | Full **Wazuh** Stack Deployment, Centralized Logging (`rsyslog`), Indexer Tuning, Detection & Falco Runtime Security |
+| **Malware & Security Eng.** | Static & Dynamic Malware Analysis, Isolated Analysis Lab Architecture, EASM, OSINT, Reverse-Proxy WAF (Coraza) |
+| **Software Engineering** | Multi-tenant SaaS, REST APIs, Real-Time AI Workflows, PostgreSQL Architecture, Cloud Deployments |
+| **Technical Education** | YouTube Tutorials, Security & DevOps Walkthroughs, Engineering Runbooks |
 
 ---
 

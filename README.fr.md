@@ -26,10 +26,10 @@
 
 Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicative (AppSec), je conçois des systèmes évolutifs et des outils de sécurité offensive et défensive. Mon travail se situe à l'intersection du **Software Engineering**, du **DevSecOps** et de l'**Application Security** : architectures backend résilientes, automatisation des contrôles de sécurité dans les pipelines CI/CD et durcissement applicatif du code jusqu'au runtime.
 
-- **DevSecOps & Sécurité CI/CD** : Secure SDLC, automatisation Shift-Left (SAST, SCA, DAST, IaC, détection de secrets, intégrité de la supply chain et signature d'artefacts), durcissement de conteneurs et détection d'anomalies au runtime.
+- **DevOps & DevSecOps** : Ingénierie de pipelines CI/CD, Infrastructure as Code (Terraform, Ansible), orchestration de conteneurs, automatisation Shift-Left (SAST, SCA, DAST, IaC, détection de secrets, intégrité supply chain et signature d'artefacts) et durcissement Linux.
 - **Application Security (AppSec)** : Tests d'intrusion Web, API REST/GraphQL et Mobile (Android/iOS), audit d'authentification/autorisation, analyse de logique métier et accompagnement à la remédiation.
-- **Security Engineering & Tooling** : Développement d'outils de sécurité en Go, gestion de surface d'attaque externe (EASM), architectures Reverse Proxy WAF (Coraza / OWASP CRS) et observabilité SIEM.
-- **Ingénierie Produit & Full-Stack** : Cofondateur et développeur de plusieurs produits SaaS en production, de la modélisation PostgreSQL aux APIs backend, workflows IA et déploiements cloud.
+- **SIEM, Security Engineering & Analyse de Malware** : Déploiement complet de stacks **SIEM Wazuh** (collecte centralisée, règles de détection, tuning et dépannage), outillage sécurité en Go (EASM, OSINT), WAF Coraza, **analyse de malwares** et mise en place de **laboratoires isolés d'analyse de malwares**.
+- **Ingénierie Produit & Partage Technique** : Cofondateur et développeur de produits SaaS en production (APIs backend, PostgreSQL, workflows IA), et partage de **tutoriels techniques DevOps, DevSecOps et sécurité sur YouTube**.
 
 ---
 
@@ -37,10 +37,12 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 
 | Domaine | Axes d'intervention |
 | :--- | :--- |
-| **DevSecOps** | Secure SDLC, Security by Design, garde-fous CI/CD, intégrité Supply Chain, Infrastructure as Code |
+| **DevOps & DevSecOps** | Automatisation CI/CD, IaC (Terraform / Ansible), Docker / Kubernetes, Secure SDLC, intégrité Supply Chain |
 | **Application Security** | Pentest Web / API / Mobile, Secure Coding, qualification de vulnérabilités, OWASP Top 10 & ASVS |
-| **Security Engineering** | EASM, automatisation OSINT, WAF Reverse-Proxy (Coraza), détection SIEM, sécurité runtime (Falco / Wazuh) |
-| **Software Engineering** | SaaS multi-tenant, APIs REST, workflows IA temps réel, architecture PostgreSQL, déploiements conteneurisés |
+| **SIEM & SecOps** | Déploiement complet **Wazuh**, journalisation centralisée (`rsyslog`), tuning d'indexeurs, détection & Falco runtime |
+| **Malware & Security Eng.** | Analyse statique et dynamique de malwares, architecture de lab d'analyse isolé, EASM, OSINT, WAF Coraza |
+| **Software Engineering** | SaaS multi-tenant, APIs REST, workflows IA temps réel, architecture PostgreSQL, déploiements cloud |
+| **Transmission & Tutoriels** | Tutoriels vidéo YouTube, démonstrations DevOps / Sécurité, runbooks techniques |
 
 ---
 
