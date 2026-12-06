@@ -64,6 +64,7 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 | **Jobsira** | `Private Repo` `AI SaaS` | Career intelligence SaaS featuring AI-driven CV/cover letter generation, job-matching analysis, multilingual translation, and real-time voice interview simulation. |
 | **[CertifyMagic](https://certifymagic.com)** | `Private Repo` `SaaS` `Automation` | Automated platform for high-fidelity PDF certificate generation, multi-tenant session management, access control, and verifiable credential sharing. |
 | **[BienLoger](https://bienloger.africa)** | `Private Repo` `In Development` `PropTech` | *(In development)* Modern real-estate platform streamlining property search, map-based discovery, tenant/landlord workflows, and verified listings. |
+| **BetApp (Bookmaker PayOps)** | `Private Repo` `FinTech` `Next.js` `PostgreSQL` | Automated bookmaker deposit and withdrawal PWA integrating Mobile Money gateways, real-time SSE transaction tracking, multi-role portals (Client, Agent, Admin), B2B commission analytics, and OWASP-hardened RBAC/audit logging. |
 
 #### Software Engineering & Side Projects (Public Repositories)
 

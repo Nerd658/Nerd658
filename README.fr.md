@@ -64,6 +64,7 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 | **Jobsira** | `Dépôt privé` `AI SaaS` | Plateforme SaaS orientée carrière intégrant génération de CV/lettres par IA, rapprochement offres/profil, traduction multilingue et simulation d'entretien vocal en temps réel. |
 | **[CertifyMagic](https://certifymagic.com)** | `Dépôt privé` `SaaS` `Automation` | Plateforme automatisée de création, gestion multi-profils, contrôle d'accès et distribution vérifiable de certificats PDF haute fidélité. |
 | **[BienLoger](https://bienloger.africa)** | `Dépôt privé` `En cours de dev` `PropTech` | *(En cours de développement)* Plateforme immobilière moderne facilitant la recherche cartographique, la gestion locative et la mise en relation sécurisée entre propriétaires et locataires. |
+| **BetApp (Gestion Dépôts/Retraits Bookmakers)** | `Dépôt privé` `FinTech` `Next.js` `PostgreSQL` | Plateforme PWA automatisée de dépôts et retraits pour comptes bookmakers intégrant passerelles Mobile Money, suivi temps réel via Server-Sent Events (SSE), portails multi-rôles (Client, Agent, Admin), analytique de commissions et durcissement OWASP (RBAC, audit logs, anti-BOLA). |
 
 #### Ingénierie Logicielle & Projets Personnels (Dépôts publics)
 
