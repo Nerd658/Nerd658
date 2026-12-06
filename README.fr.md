@@ -55,7 +55,7 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 | **[SentinelScan](https://github.com/Nerd658/sentinelscan)** | `Go` `PostgreSQL` `OpenSearch` `Docker` | Moteur distribué d'External Attack Surface Management (EASM) combinant découverte d'actifs sous contrôle de périmètre, suivi temporel DNS, inspection TLS X.509, fingerprinting de stacks et scoring d'exposition d'origine derrière CDN. |
 | **[DorkForge (dfg)](https://github.com/Nerd658/dorkforge)** | `Go` `CLI` `OSINT` `TLS` | CLI modulaire haute performance pour l'automatisation du Google Dorking (70+ signatures sur 12 catégories de risques), minage passif d'archives (Wayback/OTX), sondage HTTP concurrent et découverte d'origine via Certificate Transparency. |
 
-#### Produits SaaS en Production (Cofondateur & Ingénieur, Dépôts privés)
+#### Produits SaaS (Cofondateur & Ingénieur, Dépôts privés)
 
 > Les dépôts sources des produits SaaS commerciaux sont privés. Les liens directs vers les plateformes en ligne sont indiqués lorsqu'ils sont accessibles publiquement.
 
@@ -63,7 +63,7 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 | :--- | :--- | :--- |
 | **Jobsira** | `Dépôt privé` `AI SaaS` | Plateforme SaaS orientée carrière intégrant génération de CV/lettres par IA, rapprochement offres/profil, traduction multilingue et simulation d'entretien vocal en temps réel. |
 | **[CertifyMagic](https://certifymagic.com)** | `Dépôt privé` `SaaS` `Automation` | Plateforme automatisée de création, gestion multi-profils, contrôle d'accès et distribution vérifiable de certificats PDF haute fidélité. |
-| **[BienLoger](https://bienloger.africa)** | `Dépôt privé` `PropTech` | Plateforme immobilière moderne facilitant la recherche cartographique, la gestion locative et la mise en relation sécurisée entre propriétaires et locataires. |
+| **[BienLoger](https://bienloger.africa)** | `Dépôt privé` `En cours de dev` `PropTech` | *(En cours de développement)* Plateforme immobilière moderne facilitant la recherche cartographique, la gestion locative et la mise en relation sécurisée entre propriétaires et locataires. |
 
 #### Ingénierie Logicielle & Projets Personnels (Dépôts publics)
 

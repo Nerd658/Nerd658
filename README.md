@@ -55,7 +55,7 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 | **[SentinelScan](https://github.com/Nerd658/sentinelscan)** | `Go` `PostgreSQL` `OpenSearch` `Docker` | Distributed External Attack Surface Management (EASM) engine combining scope-enforced asset discovery, DNS mutation tracking, TLS X.509 inspection, tech fingerprinting, and origin-exposure scoring behind CDNs. |
 | **[DorkForge (dfg)](https://github.com/Nerd658/dorkforge)** | `Go` `CLI` `OSINT` `TLS` | High-performance modular CLI for automated Google Dorking (70+ signatures across 12 risk categories), Wayback/OTX passive archive mining, concurrent endpoint probing, and origin discovery via Certificate Transparency. |
 
-#### Production SaaS Platforms (Co-founder & Engineer, Private Repositories)
+#### SaaS Platforms (Co-founder & Engineer, Private Repositories)
 
 > Source repositories for commercial SaaS products are private. Live product links are provided where publicly accessible.
 
@@ -63,7 +63,7 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 | :--- | :--- | :--- |
 | **Jobsira** | `Private Repo` `AI SaaS` | Career intelligence SaaS featuring AI-driven CV/cover letter generation, job-matching analysis, multilingual translation, and real-time voice interview simulation. |
 | **[CertifyMagic](https://certifymagic.com)** | `Private Repo` `SaaS` `Automation` | Automated platform for high-fidelity PDF certificate generation, multi-tenant session management, access control, and verifiable credential sharing. |
-| **[BienLoger](https://bienloger.africa)** | `Private Repo` `PropTech` | Modern real-estate platform streamlining property search, map-based discovery, tenant/landlord workflows, and verified listings. |
+| **[BienLoger](https://bienloger.africa)** | `Private Repo` `In Development` `PropTech` | *(In development)* Modern real-estate platform streamlining property search, map-based discovery, tenant/landlord workflows, and verified listings. |
 
 #### Software Engineering & Side Projects (Public Repositories)
 
