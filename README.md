@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Mouhammad Hassan BIKIENGA — Software Engineer, DevSecOps, Application Security" width="100%" />
+  <img src="./assets/banner.svg" alt="Mouhammad Hassan BIKIENGA | Software Engineer, DevSecOps, Application Security" width="100%" />
 </div>
 
 <br />
@@ -24,7 +24,7 @@
 
 ### About
 
-Software Engineer, DevSecOps Engineer, and Application Security Specialist building scalable systems and offensive/defensive security tooling. My work sits at the intersection of **Software Engineering**, **DevSecOps**, and **Application Security** — designing resilient backends, automating security gates across CI/CD pipelines, and hardening applications from code to runtime.
+Software Engineer, DevSecOps Engineer, and Application Security Specialist building scalable systems and offensive/defensive security tooling. My work sits at the intersection of **Software Engineering**, **DevSecOps**, and **Application Security**: designing resilient backends, automating security gates across CI/CD pipelines, and hardening applications from code to runtime.
 
 - **DevOps & DevSecOps**: CI/CD pipeline engineering, Infrastructure as Code (Terraform, Ansible), container orchestration, Shift-Left automation (SAST, SCA, DAST, IaC, secret & supply-chain controls, artifact signing), and Linux hardening.
 - **Application Security (AppSec)**: Web, REST/GraphQL API, and Mobile (Android/iOS) security testing, authentication/authorization reviews, business-logic auditing, and remediation engineering.
@@ -55,7 +55,7 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 | **[SentinelScan](https://github.com/Nerd658/sentinelscan)** | `Go` `PostgreSQL` `OpenSearch` `Docker` | Distributed External Attack Surface Management (EASM) engine combining scope-enforced asset discovery, DNS mutation tracking, TLS X.509 inspection, tech fingerprinting, and origin-exposure scoring behind CDNs. |
 | **[DorkForge (dfg)](https://github.com/Nerd658/dorkforge)** | `Go` `CLI` `OSINT` `TLS` | High-performance modular CLI for automated Google Dorking (70+ signatures across 12 risk categories), Wayback/OTX passive archive mining, concurrent endpoint probing, and origin discovery via Certificate Transparency. |
 
-#### Production SaaS Platforms (Co-founder & Engineer — Private Repositories)
+#### Production SaaS Platforms (Co-founder & Engineer, Private Repositories)
 
 > Source repositories for commercial SaaS products are private. Live product links are provided where publicly accessible.
 
@@ -111,14 +111,14 @@ Software Engineer, DevSecOps Engineer, and Application Security Specialist build
 
 ---
 
-### Certifications
+### Certifications / Training
 
-- **Certified Ethical Hacker (CEH v13)** — EC-Council / Neurone
-- **ISO/IEC 27034 (Application Security)** — PECB / Box Africa
-- **ISO/IEC 27001 (ISMS)** & **ISO/IEC 27005 (Risk Management)** — PECB / Box Africa
-- **AWS Cloud Practitioner** — Cloud Foundations
-- **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy
-- **Web Penetration Testing** — OpenClassrooms
+- **Certified Ethical Hacker (CEH v13)** (EC-Council / Neurone)
+- **ISO/IEC 27034 (Application Security)** (PECB / Box Africa)
+- **ISO/IEC 27001 (ISMS)** & **ISO/IEC 27005 (Risk Management)** (PECB / Box Africa)
+- **AWS Cloud Practitioner** (Cloud Foundations)
+- **Introduction to Critical Infrastructure Protection (ICIP)** (OPSWAT Academy)
+- **Web Penetration Testing** (OpenClassrooms)
 
 ---
 

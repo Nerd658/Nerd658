@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Mouhammad Hassan BIKIENGA — Software Engineer, DevSecOps, Application Security" width="100%" />
+  <img src="./assets/banner.svg" alt="Mouhammad Hassan BIKIENGA | Software Engineer, DevSecOps, Application Security" width="100%" />
 </div>
 
 <br />
@@ -55,7 +55,7 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 | **[SentinelScan](https://github.com/Nerd658/sentinelscan)** | `Go` `PostgreSQL` `OpenSearch` `Docker` | Moteur distribué d'External Attack Surface Management (EASM) combinant découverte d'actifs sous contrôle de périmètre, suivi temporel DNS, inspection TLS X.509, fingerprinting de stacks et scoring d'exposition d'origine derrière CDN. |
 | **[DorkForge (dfg)](https://github.com/Nerd658/dorkforge)** | `Go` `CLI` `OSINT` `TLS` | CLI modulaire haute performance pour l'automatisation du Google Dorking (70+ signatures sur 12 catégories de risques), minage passif d'archives (Wayback/OTX), sondage HTTP concurrent et découverte d'origine via Certificate Transparency. |
 
-#### Produits SaaS en Production (Cofondateur & Ingénieur — Dépôts privés)
+#### Produits SaaS en Production (Cofondateur & Ingénieur, Dépôts privés)
 
 > Les dépôts sources des produits SaaS commerciaux sont privés. Les liens directs vers les plateformes en ligne sont indiqués lorsqu'ils sont accessibles publiquement.
 
@@ -111,14 +111,14 @@ Ingénieur Logiciel, Ingénieur DevSecOps et Spécialiste en Sécurité Applicat
 
 ---
 
-### Certifications
+### Certifications / Formations
 
-- **Certified Ethical Hacker (CEH v13)** — EC-Council / Neurone
-- **ISO/IEC 27034 (Application Security)** — PECB / Box Africa
-- **ISO/IEC 27001 (SMSI)** & **ISO/IEC 27005 (Gestion des Risques)** — PECB / Box Africa
-- **AWS Cloud Practitioner** — Fondamentaux Cloud
-- **Introduction to Critical Infrastructure Protection (ICIP)** — OPSWAT Academy
-- **Tests d'intrusion Web** — OpenClassrooms
+- **Certified Ethical Hacker (CEH v13)** (EC-Council / Neurone)
+- **ISO/IEC 27034 (Application Security)** (PECB / Box Africa)
+- **ISO/IEC 27001 (SMSI)** & **ISO/IEC 27005 (Gestion des Risques)** (PECB / Box Africa)
+- **AWS Cloud Practitioner** (Fondamentaux Cloud)
+- **Introduction to Critical Infrastructure Protection (ICIP)** (OPSWAT Academy)
+- **Tests d'intrusion Web** (OpenClassrooms)
 
 ---
 
