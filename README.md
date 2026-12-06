@@ -5,8 +5,8 @@
 <br />
 
 <div align="center">
-  <a href="https://m-hassanbikienga-7131b.web.app">
-    <img src="https://img.shields.io/badge/Portfolio-m--hassanbikienga-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
+  <a href="https://hassan-bikienga.me/">
+    <img src="https://img.shields.io/badge/Portfolio-hassan--bikienga.me-0f172a?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="mailto:m9bikienga@gmail.com">
     <img src="https://img.shields.io/badge/Contact-Email-0f172a?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email" />
